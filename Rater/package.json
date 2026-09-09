@@ -1,0 +1,29 @@
+{
+  "name": "rater",
+  "version": "1.0.0",
+  "description": "Set ratings on JPG/CR3 files listed in a CSV via ExifTool",
+  "type": "module",
+  "bin": {
+    "rater": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "node src/index.ts",
+    "rate": "node src/index.ts",
+    "rate:5:apply": "node src/index.ts --apply --rating 5",
+    "rate:4:apply": "node src/index.ts --apply --rating 4",
+    "rate:3:apply": "node src/index.ts --apply --rating 3",
+    "rate:2:apply": "node src/index.ts --apply --rating 2",
+    "rate:1:apply": "node src/index.ts --apply --rating 1",
+    "rate:0:apply": "node src/index.ts --apply --rating 0",
+    "test": "node --test test/**/*.test.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "engines": {
+    "node": ">=24.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.1.1",
+    "typescript": "^5.8.3"
+  },
+  "license": "MIT"
+}
