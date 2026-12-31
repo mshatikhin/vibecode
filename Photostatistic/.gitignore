@@ -1,0 +1,17 @@
+node_modules/
+dist/
+public/cards/
+.env*
+*.local.*
+*.local
+.inventory*.json
+stats*.json
+PLAN.md
+Разобрать архив.md
+*.log
+.vite/
+.DS_Store
+Thumbs.db
+
+archive/
+unsorted/

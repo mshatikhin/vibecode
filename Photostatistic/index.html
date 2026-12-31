@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Год в кадрах · PhotoStatistic</title>
+</head><body>
+<header><div class="wrap"><strong><i data-lucide="aperture"></i>PhotoStatistic</strong>
+<a href="#models" class="jump" aria-label="По моделям"><i data-lucide="users"></i><span>Модели</span></a>
+<button id="info"><i data-lucide="info"></i><span>Как считали</span></button>
+<button id="share"><i data-lucide="square-pen"></i>Создать пост</button></div></header>
+<main class="wrap">
+<section class="hero">
+<div class="year-row"><div class="tag">Итоги</div><nav id="years" aria-label="Год съёмки"></nav></div>
+<h1>Год в кадрах<span>.</span></h1>
+<div id="metrics"></div>
+</section>
+<div class="grid">
+<section><div class="heading"><h2>По месяцам</h2><div id="tabs"></div></div>
+<div id="chart"></div>
+<div id="caption"></div></section>
+<section><h2>Рекорды года</h2><div id="records"></div></section>
+</div>
+<aside id="coverage"></aside>
+<section id="gallery">
+<div class="heading"><h2>Карусель для поста</h2><a class="zip">Скачать ZIP</a></div>
+<div id="slides"></div>
+<small>PNG · 1080 × 1350 · Нажмите на карточку, чтобы открыть её</small>
+</section>
+<section id="trend">
+<div class="heading"><h2>По годам</h2><select aria-label="Показатель по годам" id="trendKey"></select></div>
+<div id="bars"></div><p id="growth"></p>
+<small>За 2023 год доступны только октябрь — декабрь. В ранних архивах часть исходников отсутствует.</small>
+</section>
+<section id="models">
+<div class="heading"><h2>По моделям <small id="count"></small></h2>
+<input type="search" id="search" aria-label="Поиск по имени" placeholder="Поиск по имени"></div>
+<p id="method"></p>
+<div class="scroll"><table><thead><tr id="modelCols"></tr></thead><tbody id="people"></tbody></table></div>
+<button id="allPeople"></button>
+</section>
+<section><div class="heading"><h2>Съёмочные дни</h2><select id="filter" aria-label="Выбрать месяц"></select></div>
+<div class="scroll"><table><thead><tr id="columns"></tr></thead><tbody></tbody></table></div>
+<button id="more"></button></section>
+</main>
+<dialog><div class="heading"><h2 id="title"></h2><button id="close" aria-label="Закрыть"><i data-lucide="x"></i></button></div><div id="content"></div></dialog>
+<script type="module" src="/main.ts"></script></body></html>

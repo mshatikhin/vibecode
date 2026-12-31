@@ -1,0 +1,25 @@
+{
+  "name": "photostatistic",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "scan": "node scan.mjs",
+    "test": "node --test",
+    "preview": "vite preview",
+    "prebuild": "node cards.mjs",
+    "predev": "node cards.mjs",
+    "cards": "node cards.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^6.0.0",
+    "lucide": "^1.97.0"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "fflate": "^0.8.4",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
